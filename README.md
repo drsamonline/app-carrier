@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-carrier — Forge app — offline, single-file, no account, no telemetry." width="100%">
+  <img src="assets/readme/card.svg" alt="app-carrier — Carry a message to someone who has no network." width="100%">
 </p>
 <!-- visual:end -->
 
