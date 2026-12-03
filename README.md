@@ -1,5 +1,11 @@
 # Carrier
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-carrier — Forge app — offline, single-file, no account, no telemetry." width="100%">
+</p>
+<!-- visual:end -->
+
 Carry a message to someone who has no network. **It does not promise delivery** — it hands you the message
 and records when it was passed on.
 
