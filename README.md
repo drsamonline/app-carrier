@@ -67,6 +67,12 @@ node tests/ui-tests.js        # the page in jsdom — 20 assertions
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+74 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026, all red: the same carrier adding a second hop (4 failures), a hop
 editing the body (crash), a tampered body accepted (3), the chain becoming a set rather than an order (2),
 the app claiming delivery (2), and a message with no body accepted (1).
